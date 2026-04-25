@@ -1,0 +1,4 @@
+/// 11 Membership Status — imagery from Stitch HTML export.
+const kMembershipPrivilegeVaultBgUrl =
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuC6NF70cWq_ZLzh7VAYOgl6_X2ZlQ_H6RWv7Xq5ctPNyJxqksfr-NUl6aTm1CDLzFfcLPdLiaIQGczCoCP8txx-U8X1PpHQ4v5rScRDK8wlwagT0Cwk_vJ6MJCylvigUB8CozYjOWXFHQpklYEqFj6ZuUlVYbKzdIFNDCD15_xhpSYTztK2-H5AXbr-aBdJ7jjt9PrXqhVmshwWVwGlBTS_-IPi7d1H8OKXaBoSBaPAI_uAXqn8bg6JaTc2fjVT4ppU7FK6grMJ-fY';
+

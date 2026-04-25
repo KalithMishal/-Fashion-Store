@@ -1,0 +1,6 @@
+/// 07 Product Detail (Final Refined) — imagery from Stitch HTML export.
+const kProductDetailHeroLuxeChronoUrl =
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuDIhdPja5FB1LKP1eXKnVhmxn6TfXGzFz8A316qP2FrahMETjrkKMsWZsKEN50kfTlPUtf7CmjkKgzF0_-dna6xbZmzI37ZQNXSM8YJ1Xuqvb0MfNfTXDWr4O_ZZzQ2m2Cd5Q2oB-BNOopcG8Gt7zplckwUyyFSOg-Eoh0LrM-LxxLaQIj4K3bQxMfKt7N2tWl4vp9Yg_lx3ltkg5WuOMPC9H-umgk86JeyRnuaaw-9LkkgR7lmrxXBzGtQI30uI9Urv6LGS0M8l_4';
+
+const kProductDetailMechanismUrl =
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuA26oZbRnIypjgewlM4lc6dzZL5suerVA21bIrgC_Ntx8Up4EmCkIJS2_vuOn6uWwrkpjeXvCR79XVJegodUF05BgLJtU32jnYtdVOgA45KAb8SRe0_lox5jCnX6lCFrhDsqW8lknqjBSeBzwUR_7UgdcWVE3ATTOSTFgB8lE8_9OMuTQmDd2HlXLPUs49cIplOP6EL6G8X84NcnePTBgcqpVJtzLmB_6cavWqbmGWyEpCAQ1v65i8Yw25snhghPLwWAP7FFXUcVng';

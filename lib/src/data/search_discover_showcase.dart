@@ -1,0 +1,6 @@
+/// 04 Search & Discover — imagery from Stitch HTML export.
+const kSearchTrendChronographsUrl =
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuDsVUvbs82-Rrwr1CDhG9NqTBo7bOEQ9-mNXd3vYoZr1NC-ck0OlNZe8jSxh4Bxeu2xN0SrX4JETjkEIXEEtOYxD36SDfWXleVnxyS9AvXsH3fFAwI5ca0jDXAW0GzzLiebeM2NVJtIlaPsyzQykSYt7fxZD-puAXcycaU8HBc81TMArpGRGdTvO3FSXfFG-q46C8pubuWhGGUs1vFug0wH0wqBlnf1iXsehaf3u03wjpQarMZhv_TUUZdAoQ9ByFqxznoo99qTM0I';
+
+const kSearchTrendRawSilkUrl =
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuCNojsz89NnblCVeFRR06QcRJHhK6N-Xd_EcF1unnwfMJql3la5SXNpAWUc5fIJzrXS64gPKDd7Uj3kXVnLHStp488Tl8NfYBL6OUrzZhplgC1B8trUY_IbUOBFfA1lZT8OAl-newtIamyFFFNOZY7ies4Lei11EfVlOOY4KEKAYjXvDeHd19s4HgeIpygdskEBltzFnRrl3Uluey7RDsb-iyLk0CYm9DEqlij082g6HtOWu7UO4kx-w3sdKvAPfBQzeG6eeqhcMO0';

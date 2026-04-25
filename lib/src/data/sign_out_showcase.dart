@@ -1,0 +1,3 @@
+/// 15 Sign Out — imagery from Stitch HTML export.
+const kSignOutObsidianBgUrl =
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuDdBiGxr9tLBG5Nk0E5IxLm1ljYnRgPLpcjhkvgx0HNhZwI21rPQP_c1IFP98F52UBxfxR-C6tC7iilTMgRIMzfOry3KJd6MsfDeXul7FZ6QN25y4lOlgV8fN7DsRHWqJGuRA52UX53806kIOFF7F3WsMsw05AlZu1g9PkhwTE0Wo5r0YCCOMIrkcmPdmIbMlig1p25HGd1edzEbTcNwU6GQdKLKZau1B-d5gVgaNgtN2gd125Mlg4S3ZkKzxnYhkyh7irqpn39lm8';

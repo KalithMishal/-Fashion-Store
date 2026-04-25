@@ -1,0 +1,7 @@
+/// 13 Checkout — Order review imagery from Stitch HTML export.
+const kCheckoutMantleCoatUrl =
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuDEavYKenNjAHk75fEs0jG0ruwLfoK0SpQjZa7EvaymzQEneiU9xHue-1s7qRVBhSVdY5_ENg0aeQKeXAFamxTxO-WnNI1QiC_8KtETzrojgD5yqOSLfGLHz80-DxNMdSknMQ9v1A6almH6xlcLotXiE92ajh6r8wS3H-JlHB5Zu4o40JAqUj2qjYJIf_ieVgFYiHNT6UD14QYBuqboyXvCrfK2OZCGcwxwC0lJHPgMcjSooSf6MsRcB3cZ7fJCW7jYM-qGDxpHbzg';
+
+const kCheckoutLeatherBootsUrl =
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuB4jd97RDlHTmlFauyo4f68cCn6yneO_SFN_vT43V1jR2b3FqRpMFafhHNJKFgEARf2XiPr3fwOF5xY5PYKZYBGJ_8kHOy2tttmRG_fGajoHIJ2Mj1TuYM3MbypNm8RuT4w-5IHtBbeLJJNIw-1Emkt_NGUEE7sV5RbEeelzcpFBGCrBKOKPn5Dg3vBUD_DwcrXrDzQ0OQFBrwRuUryleCZDElH9s5ZC7JnR4VaEvGfV22n_jpROsQTAQUhWI45BMLF1KHZyvQd2Yg';
+
